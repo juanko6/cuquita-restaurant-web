@@ -18,10 +18,11 @@ import DishCard from '../menu/DishCard.astro';
 import Reviews from './Reviews.astro';
 import Visit from './Visit.astro';
 import Week from './Week.astro';
-import { copy, ruta } from '../../lib/i18n.ts';
+import { conCifras, copy, ruta } from '../../lib/i18n.ts';
 import { REDES } from '../../lib/seo.ts';
 import { getMenu } from '../../lib/menu/index.ts';
 import { featuredDishes } from '../../lib/menu/featured.ts';
+import { menuCounts } from '../../lib/menu/counts.ts';
 import { FACHADA } from '../../lib/fotos.ts';
 import mesaServida from '../../assets/local/mesa-servida.webp';
 import clientes from '../../assets/local/clientes.webp';
@@ -35,6 +36,7 @@ const { locale } = Astro.props;
 const t = copy(locale);
 const menu = getMenu(locale);
 const destacados = featuredDishes(menu);
+const cifras = menuCounts(menu);
 ---
 
 <Base
@@ -56,7 +58,7 @@ const destacados = featuredDishes(menu);
 
   <Section tone="none">
     <SplitHeading lines={t.inicio.conceptoLineas} accent={1} />
-    <Lede text={t.inicio.conceptoTexto} />
+    <Lede text={conCifras(t.inicio.conceptoTexto, cifras)} />
     <Frame src={mesaServida} alt={t.inicio.conceptoFoto} zoom={1.35} />
   </Section>
 

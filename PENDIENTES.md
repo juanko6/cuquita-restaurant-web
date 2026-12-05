@@ -4,7 +4,7 @@ Documento de análisis: https://claude.ai/code/artifact/56576e41-37aa-47a4-a296-
 Plan de desarrollo: [PLAN-DESARROLLO.md](PLAN-DESARROLLO.md)
 Repositorio: https://github.com/juanko6/cuquita-restaurant-web
 
-Estado a 16 de septiembre de 2026. El análisis está cerrado y la dirección de arte
+Estado a 5 de diciembre de 2026. El análisis está cerrado y la dirección de arte
 definida. Lo que queda son estas tareas.
 
 Los números son identificadores y no se reciclan: cuando una se cierra baja a «Cerradas»
@@ -55,26 +55,16 @@ El carrusel de fotos de Instagram no se puede montar sin una selección de imág
 descargadas y aprobadas. No se incrusta el feed en vivo: mete cookies de terceros y
 obligaría a poner banner de consentimiento. De momento la web enlaza a los dos perfiles.
 
-### #6 · Confirmar con el restaurante los días de cada especial
+### #8 · Decidir si quieren plato del día el resto de la semana
 
-`lib/specials.ts` se fía de los `recurrence_days` de MenuUnfolded y hay dos cosas que
-no cuadran con la carta real:
+Al limpiar los especiales (ver #6, cerrada) quedaron dos: la **sopa de pollo** los lunes
+y los **patacones con chicharrón y guacamole** todos los días abiertos. Un plato que está
+siempre no es la novedad de hoy, así que de **miércoles a domingo** la tarjeta «Hoy en
+Cuquita» dice que hoy no hay plato del día. Es verdad y no es un fallo, pero deja cinco de
+los seis días de apertura con la pieza más visible de la portada sin plato ni foto.
 
-- El **martes**, día de cierre, tiene marcado el _Brazo de reina frio_. Como hay un
-  plato, el bloque «Hoy en Cuquita» nunca llega a decir que se descansa: el texto de
-  cierre está escrito y no sale nunca.
-- El **lunes** no tiene plato propio, así que el bloque encabeza con los _Patacones,
-  chicharrón y guacamole_, que están todos los días. Anuncia como novedad algo que no
-  lo es.
-
-La web ya no los enseña: `Today.astro` fuerza el cierre del martes y titula solo con
-platos propios del día, así que el lunes y el domingo dicen que no hay plato del día en
-vez de inventárselo. Pero eso es una venda, y los lunes y domingos la tarjeta grande de
-la portada se queda sin plato ni foto.
-
-**El arreglo de verdad es en MenuUnfolded**: quitar el martes de los días del postre y
-decidir qué plato quiere el restaurante para el lunes y el domingo. Hay que preguntárselo
-a ellos, que es lo que ya pedía `lib/specials.ts`.
+Si quieren la tarjeta llena toda la semana, hace falta un especial por día en
+MenuUnfolded; no hay nada que arreglar en el código. Decisión del restaurante.
 
 ### #7 · Empezar a responder reseñas de Google
 
@@ -85,6 +75,15 @@ que estén escritas; en las malas reconocer, no discutir y ofrecer volver. Arran
 ---
 
 ## Cerradas
+
+### #6 · Confirmar con el restaurante los días de cada especial
+
+**Cerrada el 5 de diciembre de 2026.** El restaurante lo arregló en MenuUnfolded, que era
+donde había que arreglarlo. El _Brazo de reina frío_ ya no está marcado el martes —el
+plato entero salió de la carta— y el lunes tiene por fin especial propio, la sopa de
+pollo. Los patacones quedaron en los seis días que el local abre, sin el martes. La
+guarda que fuerza el cierre del martes en `Today.astro` se queda, porque el hecho manda
+más que el dato. Lo que falta ahora es una decisión suya, no un dato roto: ver #8.
 
 ### #4 · Confirmar la página de Facebook viva
 
@@ -101,6 +100,11 @@ schema.
 
 - **Carta:** fuente única de verdad en MenuUnfolded, vía API pública. Sin CMS.
   No se editan descripciones ni alérgenos ni nombres de categoría.
+  **No se actualiza sola:** el build lee la caché versionada del repositorio, y la caché
+  se refresca al publicar (`deploy/publish.sh` llama a `pnpm fetch:menu`). Un cambio de
+  precios en MenuUnfolded entra en la web en el siguiente despliegue, no antes. Las
+  cifras del copy («68 platos de comida y 14 bebidas») las cuenta `lib/menu/counts.ts`
+  del propio menú, así que ya no hay que reescribirlas a mano cuando quiten un plato.
 - **Pedido online:** el botón de Heartland se queda. Funciona desde EE. UU.
   Hay que avisar del salto de dominio antes de sacar al usuario del sitio.
 - **Teléfono:** solo llamadas de voz al fijo, 610-868-5252. Ni WhatsApp ni SMS.

@@ -9,8 +9,9 @@ import Footer from '../layout/Footer.astro';
 import Section from '../ui/Section.astro';
 import SplitHeading from '../ui/SplitHeading.astro';
 import CategoryGrid from './CategoryGrid.astro';
-import { copy } from '../../lib/i18n.ts';
+import { conCifras, copy } from '../../lib/i18n.ts';
 import { getMenu } from '../../lib/menu/index.ts';
+import { menuCounts } from '../../lib/menu/counts.ts';
 import type { Locale } from '../../lib/menu/types.ts';
 
 interface Props {
@@ -21,15 +22,19 @@ const { locale } = Astro.props;
 const t = copy(locale);
 const menu = getMenu(locale);
 
+// Las cifras del copy se cuentan del propio menú: el restaurante quita y pone platos
+// en MenuUnfolded y el texto tiene que seguirle sin que nadie lo reescriba.
+const cifras = menuCounts(menu);
+
 // Solo la primera fila carga de inmediato: es lo único que se ve al abrir. Todo lo
-// demás espera a acercarse. Con 88 fotos, pedirlas todas de golpe no adelanta nada
-// y en el servidor de desarrollo llega a tumbar la conversión de imágenes.
+// demás espera a acercarse. Con casi cien fotos, pedirlas todas de golpe no adelanta
+// nada y en el servidor de desarrollo llega a tumbar la conversión de imágenes.
 const FOTOS_INMEDIATAS = 4;
 ---
 
 <Base
   title={`${t.carta.titulo} · ${t.sitio.nombre}`}
-  description={t.carta.descripcion}
+  description={conCifras(t.carta.descripcion, cifras)}
   lang={locale}
   alternate="carta"
 >
@@ -37,7 +42,7 @@ const FOTOS_INMEDIATAS = 4;
 
   <Section tone="deep" glyph>
     <SplitHeading as="h1" lines={t.carta.tituloLineas} accent={2} />
-    <p class="entradilla">{t.carta.entradilla}</p>
+    <p class="entradilla">{conCifras(t.carta.entradilla, cifras)}</p>
 
     <nav class="indice" aria-label={t.carta.irACategoria}>
       <ul class="indice__lista" role="list">

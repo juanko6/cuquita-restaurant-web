@@ -1,5 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
+import { getMenu } from '../../src/lib/menu/index.ts';
+import { menuCounts } from '../../src/lib/menu/counts.ts';
 
 /** Las rutas que ya existen. Crece con cada fase. */
 const PAGINAS = [
@@ -169,11 +171,19 @@ test.describe('/carta', () => {
     expect(fallidas, 'peticiones fallidas').toEqual([]);
   });
 
-  test('están las trece categorías y los ochenta y ocho platos', async ({ page }) => {
+  // Contra la carta real y no contra un número escrito aquí: el restaurante edita
+  // MenuUnfolded cuando quiere —ya quitó seis antojitos de una vez— y lo que importa
+  // es que la página pinte todo lo que hay y que la entradilla diga la misma cifra.
+  test('pinta la carta entera y la entradilla cuadra con ella', async ({ page }) => {
+    const menu = getMenu('es');
+    const cifras = menuCounts(menu);
+
     await page.goto('/carta');
 
-    await expect(page.locator('.grupo')).toHaveCount(13);
-    await expect(page.locator('.plato')).toHaveCount(88);
+    await expect(page.locator('.grupo')).toHaveCount(menu.categories.length);
+    await expect(page.locator('.plato')).toHaveCount(cifras.total);
+    await expect(page.locator('.entradilla')).toContainText(`${cifras.comida} platos de comida`);
+    await expect(page.locator('.entradilla')).toContainText(`${cifras.bebidas} bebidas`);
   });
 
   test('el cambio de idioma lleva a la misma página en el otro idioma', async ({ page }) => {
@@ -381,7 +391,8 @@ test.describe('el resto de páginas', () => {
 
     await expect(page.locator('h1')).toContainText('familia');
     await expect(page.locator('main')).toContainText('La Paila');
-    await expect(page.locator('main')).toContainText('2015');
+    await expect(page.locator('main')).toContainText('2007');
+    await expect(page.locator('main')).toContainText('2008');
     // La parrilla es de gas: la web no puede prometer carbón en ninguna parte.
     await expect(page.locator('main')).not.toContainText(/carbón|charcoal/i);
   });

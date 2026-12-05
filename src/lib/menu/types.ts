@@ -13,7 +13,7 @@ export type Locale = (typeof LOCALES)[number];
 export interface Dish {
   readonly id: string;
   readonly name: string;
-  /** 41 de los 88 platos no tienen descripción en español. La ficha no puede depender de ella. */
+  /** Más de un tercio de los platos no trae descripción en español. La ficha no puede depender de ella. */
   readonly description: string | null;
   readonly price: number;
   /** Nombre del archivo descargado en src/assets/menu, o null si el plato no trae foto. */

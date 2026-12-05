@@ -21,8 +21,13 @@ describe('getMenu', () => {
     const menu = getMenu('es');
     const dishes = menu.categories.flatMap((category) => category.dishes);
 
-    expect(menu.categories).toHaveLength(13);
-    expect(dishes).toHaveLength(88);
+    // Sin número fijo, por lo mismo que en los especiales: el restaurante quitó seis
+    // antojitos de golpe y el test se cayó sin que nada estuviera mal. Las cifras que
+    // salen en el copy las cuenta `menuCounts`, así que tampoco hay que escribirlas
+    // aquí. Lo que sí tiene que cumplirse es que la carta llegue entera y poblada.
+    expect(menu.categories.length).toBeGreaterThan(5);
+    expect(dishes.length).toBeGreaterThan(50);
+    expect(menu.categories.every((category) => category.dishes.length > 0)).toBe(true);
     expect(menu.restaurantName).toBe('Cuquita Restaurant');
   });
 
@@ -67,7 +72,7 @@ describe('getMenu', () => {
     const sinTexto = dishes.filter((dish) => dish.description === null);
 
     // Decisión del cliente (P-15): la carta se queda como está. La ficha de plato
-    // tiene que funcionar con estos 41 sin descripción.
+    // tiene que funcionar con los que vengan sin descripción, que son más de un tercio.
     expect(sinTexto.length).toBeGreaterThan(0);
     expect(dishes.every((dish) => dish.description !== '')).toBe(true);
   });
