@@ -10,13 +10,13 @@
 # Node. Ver deploy/oracle.md.
 #
 # Variables de entorno para apuntar a otro sitio sin tocar el script:
-#   DEPLOY_HOST (por defecto: mindcheck, el alias de ~/.ssh/config)
+#   DEPLOY_HOST (por defecto: juankoweb, el alias de ~/.ssh/config)
 #   DEPLOY_PATH (por defecto: /var/www/cuquita)
 #   DEPLOY_URL  (por defecto: https://cuquita.juanko.com)
 
 set -euo pipefail
 
-HOST="${DEPLOY_HOST:-mindcheck}"
+HOST="${DEPLOY_HOST:-juankoweb}"
 DEST="${DEPLOY_PATH:-/var/www/cuquita}"
 URL="${DEPLOY_URL:-https://cuquita.juanko.com}"
 
