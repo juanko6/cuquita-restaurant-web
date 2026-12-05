@@ -17,6 +17,21 @@ export function copy(locale: Locale): Copy {
   return copias[locale];
 }
 
+/**
+ * Rellena los huecos `{clave}` de un texto de copy.
+ *
+ * Solo se usa para las cifras de la carta, que las cuenta `menuCounts` en vez de
+ * escribirlas a mano: el restaurante quita y pone platos cuando quiere y el número
+ * tiene que seguirle. Si falta una clave, deja el hueco a la vista en vez de callarlo,
+ * que es más fácil de ver en una revisión que un texto con un «undefined» dentro.
+ */
+export function conCifras(texto: string, cifras: Readonly<Record<string, number>>): string {
+  return texto.replace(/\{(\w+)\}/g, (hueco, clave: string) => {
+    const valor = cifras[clave];
+    return valor === undefined ? hueco : String(valor);
+  });
+}
+
 /** Las rutas equivalentes en cada idioma, para el enlace de cambio y el hreflang. */
 export const RUTAS = {
   inicio: { es: '/', en: '/en/' },

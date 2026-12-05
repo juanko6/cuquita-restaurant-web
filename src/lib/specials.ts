@@ -1,13 +1,14 @@
 /**
  * Especiales del día.
  *
- * MenuUnfolded guarda cada especial con un array `recurrence_days` de enteros 0-6.
- * El índice 0 es lunes: "Jueves de Lentejas" viene con [3], el martes —el único día que
- * el restaurante cierra— es el único índice sin especial propio, y construido un viernes
- * la home saca el sancocho. El mapeo es correcto.
+ * MenuUnfolded guarda cada especial con un array `recurrence_days` de enteros 0-6,
+ * donde 0 es lunes. El restaurante limpió la lista en diciembre de 2026 y ahora trae
+ * dos: la sopa de pollo solo el lunes, y los patacones con chicharrón todos los días
+ * abiertos —los seis que no son martes—. El martes, día de cierre, ya no tiene nada
+ * marcado, que era lo que había que arreglar en el proveedor.
  *
- * Lo que sigue abierto no es técnico: confirmar con el restaurante que esos son de
- * verdad los días de cada plato (ver PENDIENTES.md).
+ * Por eso de miércoles a domingo no hay plato propio y el bloque de la portada lo
+ * dice: tener un solo especial de día es una decisión suya, no un fallo de aquí.
  */
 
 import type { Special } from './menu/types.ts';

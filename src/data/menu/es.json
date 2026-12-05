@@ -19,7 +19,7 @@
         {
           "id": "87999e97-4be3-4e58-a7b2-c9bf2e3edca9",
           "name": "Pandebono",
-          "price": 2.25,
+          "price": 2.39,
           "is_available": true,
           "description": null,
           "details": null,
@@ -34,7 +34,7 @@
         {
           "id": "6398fdc5-9c8b-49db-8be7-8bdc4e2ea235",
           "name": "Buñuelo",
-          "price": 2,
+          "price": 2.25,
           "is_available": true,
           "description": null,
           "details": null,
@@ -49,7 +49,7 @@
         {
           "id": "33a274e0-f39d-4729-b37c-cce72ab333a5",
           "name": "Arepa Choclo",
-          "price": 4,
+          "price": 4.2,
           "is_available": true,
           "description": null,
           "details": null,
@@ -64,7 +64,7 @@
         {
           "id": "38fbe535-fb9c-426d-865a-356a12fc5cd4",
           "name": "Arepa Choclo con Queso/with cheese",
-          "price": 4.99,
+          "price": 5.25,
           "is_available": true,
           "description": null,
           "details": null,
@@ -79,101 +79,11 @@
         {
           "id": "eed670a0-0484-41c2-9fe6-8bf7239d0547",
           "name": "Pasteles de Hojaldre Rellenos",
-          "price": 3.75,
+          "price": 3.95,
           "is_available": true,
           "description": "(guayaba, arequipe, queso crema, queso dulce)",
           "details": null,
           "image_url": "https://menuunfolded.com/uploads/user_af4f0964-5e0a-4237-a6eb-2a47012a19ba_juanko-dev/cuquita-restaurant_20260406/dish_20260408180719.webp",
-          "allergens": [],
-          "is_featured": false,
-          "featured_size": 1,
-          "promo_price": null,
-          "promo_start": null,
-          "promo_end": null
-        },
-        {
-          "id": "bfec4421-73d1-4866-9619-1190a4966e5f",
-          "name": "Brazo de reina",
-          "price": 4.5,
-          "is_available": true,
-          "description": null,
-          "details": null,
-          "image_url": "https://menuunfolded.com/uploads/user_af4f0964-5e0a-4237-a6eb-2a47012a19ba_juanko-dev/cuquita-restaurant_20260406/dish_20260828231428.jpg",
-          "allergens": [],
-          "is_featured": false,
-          "featured_size": 1,
-          "promo_price": null,
-          "promo_start": null,
-          "promo_end": null
-        },
-        {
-          "id": "5011e707-f57d-46f6-82ee-0558a4738669",
-          "name": "Mil hojas",
-          "price": 5.99,
-          "is_available": true,
-          "description": null,
-          "details": null,
-          "image_url": "https://menuunfolded.com/uploads/user_af4f0964-5e0a-4237-a6eb-2a47012a19ba_juanko-dev/cuquita-restaurant_20260406/dish_20260828231543.jpg",
-          "allergens": [],
-          "is_featured": false,
-          "featured_size": 1,
-          "promo_price": null,
-          "promo_start": null,
-          "promo_end": null
-        },
-        {
-          "id": "981579ce-75b3-4644-973d-82fd0cb6ff47",
-          "name": "Pan hawaiano",
-          "price": 4.99,
-          "is_available": true,
-          "description": null,
-          "details": null,
-          "image_url": "https://menuunfolded.com/uploads/user_af4f0964-5e0a-4237-a6eb-2a47012a19ba_juanko-dev/cuquita-restaurant_20260406/dish_20260828231646.jpg",
-          "allergens": [],
-          "is_featured": false,
-          "featured_size": 1,
-          "promo_price": null,
-          "promo_start": null,
-          "promo_end": null
-        },
-        {
-          "id": "49ac8810-abdd-4927-8d4a-f5eecacde850",
-          "name": "Pan jamón y queso",
-          "price": 4.5,
-          "is_available": true,
-          "description": null,
-          "details": null,
-          "image_url": "https://menuunfolded.com/uploads/user_af4f0964-5e0a-4237-a6eb-2a47012a19ba_juanko-dev/cuquita-restaurant_20260406/dish_20260828231909.jpg",
-          "allergens": [],
-          "is_featured": false,
-          "featured_size": 1,
-          "promo_price": null,
-          "promo_start": null,
-          "promo_end": null
-        },
-        {
-          "id": "10b190f1-86d4-46b1-adbe-f8cfde92c32f",
-          "name": "Croissant con queso",
-          "price": 3.5,
-          "is_available": true,
-          "description": null,
-          "details": null,
-          "image_url": "https://menuunfolded.com/uploads/user_af4f0964-5e0a-4237-a6eb-2a47012a19ba_juanko-dev/cuquita-restaurant_20260406/dish_20260529173121.png",
-          "allergens": [],
-          "is_featured": false,
-          "featured_size": 1,
-          "promo_price": null,
-          "promo_start": null,
-          "promo_end": null
-        },
-        {
-          "id": "4e20d5d3-ae1a-4b64-9e9a-833ee162553b",
-          "name": "Empanada de cambray",
-          "price": 3.99,
-          "is_available": true,
-          "description": "Rellena de guayaba y queso",
-          "details": null,
-          "image_url": "https://menuunfolded.com/uploads/user_af4f0964-5e0a-4237-a6eb-2a47012a19ba_juanko-dev/cuquita-restaurant_20260406/dish_20260530195849.png",
           "allergens": [],
           "is_featured": false,
           "featured_size": 1,
@@ -192,7 +102,7 @@
         {
           "id": "9cb5e6aa-f0fe-4e59-b4a6-f09fc53c8bda",
           "name": "Picada Cuquita",
-          "price": 23.99,
+          "price": 25.19,
           "is_available": true,
           "description": "Carne de res, pollo y cerdo, chorizo, chicharrón, platanitos, papa criolla y arepa",
           "details": null,
@@ -207,7 +117,7 @@
         {
           "id": "6d69d094-385e-49c7-aa78-4bd5030f7639",
           "name": "Empanadas de Carne, Pollo o Queso",
-          "price": 2.5,
+          "price": 2.6,
           "is_available": true,
           "description": null,
           "details": null,
@@ -222,7 +132,7 @@
         {
           "id": "1e497e91-eb2a-4350-a448-2d4f6499f347",
           "name": "Patacones con Hogao",
-          "price": 8.99,
+          "price": 9.4,
           "is_available": true,
           "description": null,
           "details": null,
@@ -237,7 +147,7 @@
         {
           "id": "cea3a0eb-973b-4134-bb87-d27d131c367d",
           "name": "Cuquita Hamburguesa Sencilla / One Patty",
-          "price": 14.99,
+          "price": 15.75,
           "is_available": true,
           "description": "Jugosa carne con tocineta, cebolla salteada, queso fresco, queso americano, papita triturada, salsas de ajo, de piña y rosada, servida con papitas a la francesa",
           "details": null,
@@ -252,7 +162,7 @@
         {
           "id": "078444df-7c42-43b6-9fd0-d4ef3230b7bd",
           "name": "Cuquita Hamburguesa Doble / With Two Patties",
-          "price": 16.99,
+          "price": 17.85,
           "is_available": true,
           "description": "Jugosa carne con tocineta, cebolla salteada, queso fresco, queso americano, papita triturada, salsas de ajo, de piña y rosada, servida con papitas a la francesa",
           "details": null,
@@ -267,7 +177,7 @@
         {
           "id": "0d57be9a-2436-4f25-ba70-9e83dba96c1b",
           "name": "Patacón con Todo",
-          "price": 14.99,
+          "price": 15.75,
           "is_available": true,
           "description": "Carne y pollo desmechado, chorizo y chicharrón mezclados en salsa a la criolla y servidos sobre un gran patacón con salsa rosada y aguacate",
           "details": null,
@@ -282,7 +192,7 @@
         {
           "id": "851ac335-fd50-4584-be35-6f12cbe73b35",
           "name": "Patacón con Camarones",
-          "price": 12.99,
+          "price": 13.65,
           "is_available": true,
           "description": "Camarones mezclados en una salsa a la criolla servido sobre un gran patacón con salsa rosada y aguacate",
           "details": null,
@@ -297,7 +207,7 @@
         {
           "id": "a32a9645-adfe-4d07-9814-b558f9794a05",
           "name": "Patacón con carne",
-          "price": 12.99,
+          "price": 13.65,
           "is_available": true,
           "description": "Carne de res desmechada mezclada en una salsa a la criolla servido sobre un gran patacón con salsa rosada y aguacate",
           "details": null,
@@ -312,7 +222,7 @@
         {
           "id": "ae51e031-f0da-4d4b-abf3-e8a4077a49d5",
           "name": "Patacón con pollo",
-          "price": 12.99,
+          "price": 13.65,
           "is_available": true,
           "description": "Pechuga de pollo desmechada mezclada en una salsa a la criolla servido sobre un gran patacón con salsa rosada y aguacate",
           "details": null,
@@ -327,7 +237,7 @@
         {
           "id": "1e7aa146-b867-49c8-a4c6-f849ef284fb6",
           "name": "Alitas originales o picantes",
-          "price": 12.99,
+          "price": 13.65,
           "is_available": true,
           "description": null,
           "details": null,
@@ -342,7 +252,7 @@
         {
           "id": "291cedcb-13a3-41d4-8170-e8417025646a",
           "name": "Chicharrón con Arepa",
-          "price": 8.99,
+          "price": 9.45,
           "is_available": true,
           "description": null,
           "details": null,
@@ -372,7 +282,7 @@
         {
           "id": "bf7fa97e-25a2-4cac-aa47-3438f4159c18",
           "name": "Chorizo con Arepa",
-          "price": 5.99,
+          "price": 6.29,
           "is_available": true,
           "description": null,
           "details": null,
@@ -387,7 +297,7 @@
         {
           "id": "17d9a609-e477-4c25-8b46-730baec186e8",
           "name": "Salchipapa",
-          "price": 7.99,
+          "price": 8.39,
           "is_available": true,
           "description": null,
           "details": null,
@@ -410,7 +320,7 @@
         {
           "id": "6a50c35b-8928-4cac-94f9-856916a31515",
           "name": "Churrasco Cuquita",
-          "price": 28.99,
+          "price": 29.99,
           "is_available": true,
           "description": "Entraña angus marinada y asada a la parrilla \n*Servido con chimichurri y dos acompañantes",
           "details": null,
@@ -425,7 +335,7 @@
         {
           "id": "1d14e38b-50c0-46bc-8721-cad940fb4993",
           "name": "Parrillada Cuquita",
-          "price": 34.99,
+          "price": 36.99,
           "is_available": true,
           "description": "Entraña angus, costilla de cerdo ahumada, pechuga de pollo, lomo de cerdo, chorizo y chicharrón, servido con chimichurri y dos acompañantes.",
           "details": null,
@@ -440,7 +350,7 @@
         {
           "id": "6362bab9-b117-4c86-b0b4-93428552d622",
           "name": "Arroz Mixto Cuquita",
-          "price": 23.99,
+          "price": 24.99,
           "is_available": true,
           "description": "Arroz frito mezclado con camarones, pollo, chorizo, chicharron, huevo, alverja y zanahoria. Servido con ensalada y dos acompañantes",
           "details": null,
@@ -463,7 +373,7 @@
         {
           "id": "0395d3d9-eeca-41fb-8cf1-3cddecc67006",
           "name": "Carne Asada",
-          "price": 20.99,
+          "price": 21.99,
           "is_available": true,
           "description": "*Servido con: ensalada, arroz, frijoles y un acompañante",
           "details": null,
@@ -478,7 +388,7 @@
         {
           "id": "f6c958d8-7483-4e51-9ae0-e2590ccea69f",
           "name": "Pechuga asada",
-          "price": 19.99,
+          "price": 20.99,
           "is_available": true,
           "description": "*Servido con: ensalada, arroz, frijoles y un acompañante",
           "details": null,
@@ -493,7 +403,7 @@
         {
           "id": "0f0cc109-cbae-4f58-b75a-e012ead5b0e1",
           "name": "Lomo de cerdo asado",
-          "price": 19.99,
+          "price": 20.99,
           "is_available": true,
           "description": "*Servido con: ensalada, arroz, frijoles y un acompañante",
           "details": null,
@@ -508,7 +418,7 @@
         {
           "id": "e456a087-71bd-4cc0-ae27-51056ef4956f",
           "name": "Lengua asada",
-          "price": 19.99,
+          "price": 20.99,
           "is_available": true,
           "description": "*Servido con: ensalada, arroz, frijoles y un acompañante",
           "details": null,
@@ -523,7 +433,7 @@
         {
           "id": "5755e59e-740f-421c-8372-7ab04038ed49",
           "name": "Sobrebarriga asada",
-          "price": 20.99,
+          "price": 21.99,
           "is_available": true,
           "description": "*Servido con: ensalada, arroz, frijoles y un acompañante",
           "details": null,
@@ -546,7 +456,7 @@
         {
           "id": "0df3decc-0113-438b-acc0-6d861e61c9b8",
           "name": "Pechuga Encebollada",
-          "price": 20.99,
+          "price": 21.99,
           "is_available": true,
           "description": "*Servido con: ensalada, arroz, frijoles y un acompañante",
           "details": null,
@@ -561,7 +471,7 @@
         {
           "id": "d0c1dc30-b10e-49ef-b333-28152c277126",
           "name": "Bistec Encebollado",
-          "price": 21.99,
+          "price": 22.99,
           "is_available": true,
           "description": "*Servido con: ensalada, arroz, frijoles y un acompañante",
           "details": null,
@@ -584,7 +494,7 @@
         {
           "id": "6e7c1976-023e-42b1-8321-a59951b27fc9",
           "name": "Bistec a la criolla",
-          "price": 20.99,
+          "price": 21.99,
           "is_available": true,
           "description": "*Servido con: arroz, frijoles y yuca",
           "details": null,
@@ -599,7 +509,7 @@
         {
           "id": "cdd2e360-c6d7-4dcb-b935-921c900f1b1f",
           "name": "Lengua a la criolla",
-          "price": 19.99,
+          "price": 20.99,
           "is_available": true,
           "description": "*Servido con: arroz, frijoles y yuca",
           "details": null,
@@ -614,7 +524,7 @@
         {
           "id": "6cb388bc-f9f3-4f9a-93c9-c2ec00b6a3a2",
           "name": "Sobrebarriga a la criolla",
-          "price": 20.99,
+          "price": 21.99,
           "is_available": true,
           "description": "*Servido con: arroz, frijoles y yuca",
           "details": null,
@@ -629,7 +539,7 @@
         {
           "id": "a22e52bf-91d1-4bf2-b689-e381b0d8834f",
           "name": "Pechuga a la criolla",
-          "price": 19.99,
+          "price": 20.99,
           "is_available": true,
           "description": "*Servido con: arroz, frijoles y yuca",
           "details": null,
@@ -652,7 +562,7 @@
         {
           "id": "64ef63e7-3c04-48f5-bdb8-ffa96784bd1e",
           "name": "Bandeja paisa",
-          "price": 23.99,
+          "price": 24.99,
           "is_available": true,
           "description": "Arroz, frijoles, chicharrón, chorizo, carne angus asada, huevo frito, plátano maduro, aguacate y arepa",
           "details": null,
@@ -667,7 +577,7 @@
         {
           "id": "54c0810a-87f9-47cd-a9dc-d5379fb007d1",
           "name": "Chuleta de Cerdo o Pollo",
-          "price": 19.99,
+          "price": 20.99,
           "is_available": true,
           "description": "Lomo o pechuga apanada servido con ensalada, arroz y un acompañante",
           "details": null,
@@ -682,7 +592,7 @@
         {
           "id": "881dcc80-1f5d-4622-b40a-dc2fd439ff55",
           "name": "Bistec a caballo",
-          "price": 22.5,
+          "price": 23.6,
           "is_available": true,
           "description": "Carne de res angus con cebolla salteada y con su tradicional huevo frito. Servido con ensalada, arroz, frijoles y un acompañante",
           "details": null,
@@ -697,7 +607,7 @@
         {
           "id": "02880e16-523a-40fd-a8a7-5742662c9464",
           "name": "Arroz con Pollo",
-          "price": 18.99,
+          "price": 19.99,
           "is_available": true,
           "description": "Arroz amarillo mezclado con pollo desmechado, alverja y zanahoria. Servido con ensalada y un acompañante",
           "details": null,
@@ -720,7 +630,7 @@
         {
           "id": "38d9d6e6-30fe-411a-9ad3-5c3486a61137",
           "name": "Cazuela de Mariscos",
-          "price": 28.99,
+          "price": 30.45,
           "is_available": true,
           "description": "Camarones, calamares, mejillones, carne de cangrejo**\n**Servidos con patacones y arroz blanco",
           "details": null,
@@ -735,7 +645,7 @@
         {
           "id": "7dc1a8b1-c210-40f4-b7eb-fca8f5058b7d",
           "name": "Camarones al Ajillo con Ensalada",
-          "price": 24.99,
+          "price": 26.25,
           "is_available": true,
           "description": "**Servidos con patacones y arroz blanco",
           "details": null,
@@ -765,7 +675,7 @@
         {
           "id": "e27c0a97-d005-4918-a7be-6d30c12c7ed1",
           "name": "Filete Pargo rojo a la marinera",
-          "price": 28.99,
+          "price": 30.45,
           "is_available": true,
           "description": "Filete al vapor cubierto de mariscos, y vegetales en salsa a base de leche de coco**\n**Servidos con patacones y arroz blanco",
           "details": null,
@@ -780,7 +690,7 @@
         {
           "id": "9846de81-acf7-4a14-a08a-ca79edb515ae",
           "name": "Asopao de camarones",
-          "price": 24.99,
+          "price": 26.25,
           "is_available": true,
           "description": "*Servidos con patacones",
           "details": null,
@@ -795,7 +705,7 @@
         {
           "id": "ff5852bb-8fb7-41a6-a0fb-7d1f49148683",
           "name": "Ceviche de camarones",
-          "price": 24.99,
+          "price": 26.25,
           "is_available": true,
           "description": "Pídalo a su gusto en salsa roja o rosada*\n*Servidos con patacones",
           "details": null,
@@ -810,7 +720,7 @@
         {
           "id": "48fcc2e9-e149-4ec2-8c65-50b88c90d457",
           "name": "Arroz con camarones",
-          "price": 24.99,
+          "price": 26.25,
           "is_available": true,
           "description": "*Servidos con patacones",
           "details": null,
@@ -825,7 +735,7 @@
         {
           "id": "2b3fc0be-a291-4315-b36c-af6a820d37af",
           "name": "Paella",
-          "price": 30.99,
+          "price": 32.55,
           "is_available": true,
           "description": "*Servidos con patacones",
           "details": null,
@@ -851,7 +761,7 @@
         {
           "id": "46dc697a-2232-43da-a963-57f5f2a1cd04",
           "name": "Carnita Asada + 2 Acompañantes",
-          "price": 13.99,
+          "price": 14.69,
           "is_available": true,
           "description": null,
           "details": null,
@@ -866,7 +776,7 @@
         {
           "id": "2f74dc39-3eea-4cba-9533-fcabc7f6e0c7",
           "name": "Pechuguita asada + 2 acompañantes",
-          "price": 12.99,
+          "price": 13.69,
           "is_available": true,
           "description": null,
           "details": null,
@@ -881,7 +791,7 @@
         {
           "id": "478e31a1-afe8-4e38-b46f-15d3f22aa8b3",
           "name": "Alitas + papas a la francesa",
-          "price": 10.99,
+          "price": 11.55,
           "is_available": true,
           "description": null,
           "details": null,
@@ -896,7 +806,7 @@
         {
           "id": "0e0709c0-a94f-49ee-9f77-75425ee26533",
           "name": "Deditos de Pollo + Papas a la Francesa",
-          "price": 10.99,
+          "price": 11.55,
           "is_available": true,
           "description": null,
           "details": null,
@@ -911,7 +821,7 @@
         {
           "id": "e4bb48c5-1b4c-43ef-a7d8-99cb12daf7ce",
           "name": "Deditos de queso",
-          "price": 7.99,
+          "price": 8.39,
           "is_available": true,
           "description": null,
           "details": null,
@@ -926,7 +836,7 @@
         {
           "id": "bc2c2058-bad1-4046-9265-3517f7cb65f5",
           "name": "Hamburguesa + Papas a la Francesa",
-          "price": 12.99,
+          "price": 13.69,
           "is_available": true,
           "description": null,
           "details": null,
@@ -949,7 +859,7 @@
         {
           "id": "19b0e631-20ef-4ba9-a885-72d491c928d1",
           "name": "Arroz",
-          "price": 4.99,
+          "price": 5.25,
           "is_available": true,
           "description": null,
           "details": null,
@@ -964,7 +874,7 @@
         {
           "id": "028bfa2a-803a-4a2d-ad5d-67352c4b4646",
           "name": "Yuca frita",
-          "price": 4.99,
+          "price": 5.25,
           "is_available": true,
           "description": null,
           "details": null,
@@ -979,7 +889,7 @@
         {
           "id": "2191e5c6-f502-487e-8703-67e8a41d9822",
           "name": "Frijoles",
-          "price": 4.99,
+          "price": 5.25,
           "is_available": true,
           "description": null,
           "details": null,
@@ -994,7 +904,7 @@
         {
           "id": "859cfadf-d4ef-401b-8645-c7904b54c46e",
           "name": "Ensalada",
-          "price": 4.99,
+          "price": 5.25,
           "is_available": true,
           "description": null,
           "details": null,
@@ -1009,7 +919,7 @@
         {
           "id": "3dddfe6d-c292-4c69-94e2-ee9aafb38d1e",
           "name": "Patacones",
-          "price": 4.99,
+          "price": 5.25,
           "is_available": true,
           "description": null,
           "details": null,
@@ -1024,7 +934,7 @@
         {
           "id": "717e9e14-e1d7-40d4-a9af-61cba5a09d79",
           "name": "Plátano maduro",
-          "price": 4.99,
+          "price": 5.25,
           "is_available": true,
           "description": null,
           "details": null,
@@ -1039,7 +949,7 @@
         {
           "id": "de7a903f-83b6-4b85-afdf-9065a9d2b223",
           "name": "Aguacate",
-          "price": 4.99,
+          "price": 5.25,
           "is_available": true,
           "description": null,
           "details": null,
@@ -1054,7 +964,7 @@
         {
           "id": "e8bc1550-9b54-4c3b-95aa-9159e0b1dfcc",
           "name": "Papa Criolla",
-          "price": 4.99,
+          "price": 5.25,
           "is_available": true,
           "description": null,
           "details": null,
@@ -1069,7 +979,7 @@
         {
           "id": "7559197b-f3f4-4053-8f0d-f7cf952fd746",
           "name": "Papas a la francesa",
-          "price": 4.99,
+          "price": 5.25,
           "is_available": true,
           "description": null,
           "details": null,
@@ -1092,7 +1002,7 @@
         {
           "id": "4afc1321-a3f5-4aee-b568-b7cc36240a6a",
           "name": "Calentado",
-          "price": 16.99,
+          "price": 17.85,
           "is_available": true,
           "description": "Calentado de arroz y frijoles con carne asada, huevos pericos y arepa con queso",
           "details": null,
@@ -1107,7 +1017,7 @@
         {
           "id": "3be34a3b-8331-416e-8d49-14ff5330a018",
           "name": "Arepa con Huevos al Gusto",
-          "price": 10.99,
+          "price": 11.55,
           "is_available": true,
           "description": null,
           "details": null,
@@ -1122,7 +1032,7 @@
         {
           "id": "0594f66f-5018-404c-9797-acfcf6fcbb94",
           "name": "Cuquita Tortilla",
-          "price": 12.99,
+          "price": 13.65,
           "is_available": true,
           "description": "Tortilla de huevo con queso fresco, chorizo, chicharrón y vegetales",
           "details": null,
@@ -1137,7 +1047,7 @@
         {
           "id": "9c66b22c-306e-4be4-aa65-37e974b86409",
           "name": "Arepa con Lomo de Cerdo, Res o Pechuga Asada",
-          "price": 11.99,
+          "price": 12.59,
           "is_available": true,
           "description": null,
           "details": null,
@@ -1152,7 +1062,7 @@
         {
           "id": "7a366f01-8245-40b4-b1a7-999718c54447",
           "name": "Salchipapa con Huevos Blandos",
-          "price": 11.99,
+          "price": 12.59,
           "is_available": true,
           "description": "Huevos blandos sobre papas a la francesa, salchicha",
           "details": null,
@@ -1167,7 +1077,7 @@
         {
           "id": "4830e8ab-2ffa-46de-8750-595b64a0ee2d",
           "name": "Huevos a la Jardinera",
-          "price": 10.99,
+          "price": 11.65,
           "is_available": true,
           "description": "Tortilla de Huevo con Vegetales",
           "details": null,
@@ -1182,7 +1092,7 @@
         {
           "id": "24770e03-f902-420e-b6c3-c1ffbd42613a",
           "name": "Arepa con Todo",
-          "price": 11.99,
+          "price": 12.59,
           "is_available": true,
           "description": "Carne y pollo desmechados, chorizo y chicharrón mezclados en salsa criolla y servidos sobre una arepa",
           "details": null,
@@ -1197,7 +1107,7 @@
         {
           "id": "b40e6cb8-9a5e-4fa5-99c4-f084f4bd7e36",
           "name": "Arepa con Carne de Res o Pollo Desmechada",
-          "price": 10.99,
+          "price": 11.59,
           "is_available": true,
           "description": "Carne de pollo o de res desmechada mezclada en salsa a la criolla, servida sobre una arepa",
           "details": null,
@@ -1220,7 +1130,7 @@
         {
           "id": "55bf40cb-b586-49a1-8043-f39fb45dab58",
           "name": "Batidos de frutas en leche",
-          "price": 5.99,
+          "price": 6.29,
           "is_available": true,
           "description": "Batidos de frutas en leche\nMora\nMaracuyá\nGuanábana\nPapaya\nTomate de árbol\nAguacate\nMango\nLulo\nGuayaba",
           "details": null,
@@ -1235,7 +1145,7 @@
         {
           "id": "610ad99c-c64f-4672-b29a-d57e55d9a257",
           "name": "Jugos en Agua",
-          "price": 4.99,
+          "price": 5.25,
           "is_available": true,
           "description": "Batidos de frutas en agua\nMora\nMaracuyá\nGuanábana\nPapaya\nTomate de árbol\nAguacate\nMango\nLulo\nGuayaba",
           "details": null,
@@ -1250,7 +1160,7 @@
         {
           "id": "a6939848-02cd-47f5-868b-5ea3d1c7615a",
           "name": "Milo",
-          "price": 4.99,
+          "price": 5.25,
           "is_available": true,
           "description": null,
           "details": null,
@@ -1265,7 +1175,7 @@
         {
           "id": "f74a0f27-f1f4-4866-86e7-ebe8963c52b6",
           "name": "Tinto",
-          "price": 2.99,
+          "price": 3.15,
           "is_available": true,
           "description": null,
           "details": null,
@@ -1280,7 +1190,7 @@
         {
           "id": "9d28e601-7af7-4edb-b2f9-ffe8596a3746",
           "name": "Café con leche L",
-          "price": 4.99,
+          "price": 5.25,
           "is_available": true,
           "description": null,
           "details": null,
@@ -1310,7 +1220,7 @@
         {
           "id": "a9bf3790-b009-4cdb-8e6f-c78926ebc87c",
           "name": "Agua de panela",
-          "price": 2.99,
+          "price": 3.15,
           "is_available": true,
           "description": null,
           "details": null,
@@ -1325,7 +1235,7 @@
         {
           "id": "ea3f8fea-a815-4390-8016-cd370b321d04",
           "name": "Botella de agua",
-          "price": 1.75,
+          "price": 1.85,
           "is_available": true,
           "description": null,
           "details": null,
@@ -1348,7 +1258,7 @@
         {
           "id": "be5f5321-9ba2-45a4-9153-7269c9b2fed5",
           "name": "Postobón",
-          "price": 2.99,
+          "price": 3.15,
           "is_available": true,
           "description": "Colombiana, manzana, piña, uva, tamarindo, naranja, Kola roman, Quatro y bretaña",
           "details": null,
@@ -1363,7 +1273,7 @@
         {
           "id": "9f965b28-521d-4f63-a586-c08229ce68f1",
           "name": "Lata",
-          "price": 2.49,
+          "price": 2.75,
           "is_available": true,
           "description": "Coke, diet coke, Sprite, gingerale, pepsi",
           "details": null,
@@ -1378,7 +1288,7 @@
         {
           "id": "e8bdc380-4386-42e2-a807-35175ae783ea",
           "name": "Botella",
-          "price": 3.49,
+          "price": 3.99,
           "is_available": true,
           "description": "Coke",
           "details": null,
@@ -1393,7 +1303,7 @@
         {
           "id": "ecaf11d9-81e1-4b0b-affd-4d97f69f49ac",
           "name": "Jugo HiT",
-          "price": 2.99,
+          "price": 3.15,
           "is_available": true,
           "description": "Mora, lulo, mango, piña naranja, tropical",
           "details": null,
@@ -1408,7 +1318,7 @@
         {
           "id": "cb610066-6a51-4488-af35-613df5c9020a",
           "name": "Pony Malta",
-          "price": 3.5,
+          "price": 3.89,
           "is_available": true,
           "description": null,
           "details": null,
@@ -1423,7 +1333,7 @@
         {
           "id": "757f9b9f-5a8b-48b6-9ee4-5254927a5f19",
           "name": "Vive 100",
-          "price": 2.89,
+          "price": 3.39,
           "is_available": true,
           "description": null,
           "details": null,
@@ -1441,54 +1351,20 @@
   ],
   "featured_items": [
     {
-      "id": "d9cccdb8-2c58-4ec0-a83c-3c77a8ba943b",
-      "title": "Jueves de Lentejas",
+      "id": "95326ecc-765f-4f78-b96b-9ec881900385",
+      "title": "Especial del día: Sopa de pollo",
       "description": "Servido con arroz blanco, ensalada, pechuga de pollo o carne de res asada, tajadas de plátano maduro, patacón o yuca frita.",
       "details": null,
-      "image_url": "https://menuunfolded.com/uploads/user_af4f0964-5e0a-4237-a6eb-2a47012a19ba_juanko-dev/cuquita-restaurant_20260406/featured_20260415143201.png",
-      "price": 14.99,
+      "image_url": "https://menuunfolded.com/uploads/user_af4f0964-5e0a-4237-a6eb-2a47012a19ba_juanko-dev/cuquita-restaurant_20260406/featured_20260828230207.jpg",
+      "price": 15.75,
       "promo_price": null,
       "promo_start": null,
       "promo_end": null,
-      "featured_size": 1,
-      "sort_order": 1,
+      "featured_size": 2,
+      "sort_order": 5,
       "is_active": true,
       "recurrence_days": [
-        3
-      ]
-    },
-    {
-      "id": "d9d85ddc-0565-4e4d-b5e5-ee7e86787c71",
-      "title": "Viernes de Sancocho de cola",
-      "description": "Servido con arroz blanco, ensalada, pechuga de pollo o carne de res asada, tajadas de plátano maduro, patacón o yuca frita.",
-      "details": null,
-      "image_url": "https://menuunfolded.com/uploads/user_af4f0964-5e0a-4237-a6eb-2a47012a19ba_juanko-dev/cuquita-restaurant_20260406/featured_20260508203545.jpg",
-      "price": 16.99,
-      "promo_price": null,
-      "promo_start": null,
-      "promo_end": null,
-      "featured_size": 3,
-      "sort_order": 2,
-      "is_active": true,
-      "recurrence_days": [
-        4
-      ]
-    },
-    {
-      "id": "5dd5efc5-9281-40be-9666-7b373af66244",
-      "title": "Sopita carne de res",
-      "description": null,
-      "details": null,
-      "image_url": "https://menuunfolded.com/uploads/user_af4f0964-5e0a-4237-a6eb-2a47012a19ba_juanko-dev/cuquita-restaurant_20260406/featured_20260828204211.jpg",
-      "price": 14.99,
-      "promo_price": null,
-      "promo_start": null,
-      "promo_end": null,
-      "featured_size": 3,
-      "sort_order": 6,
-      "is_active": true,
-      "recurrence_days": [
-        2
+        0
       ]
     },
     {
@@ -1497,74 +1373,12 @@
       "description": null,
       "details": null,
       "image_url": "https://menuunfolded.com/uploads/user_af4f0964-5e0a-4237-a6eb-2a47012a19ba_juanko-dev/cuquita-restaurant_20260406/featured_20260828183008.jpg",
-      "price": 12.99,
+      "price": 13.59,
       "promo_price": null,
       "promo_start": null,
       "promo_end": null,
       "featured_size": 1,
       "sort_order": 10,
-      "is_active": true,
-      "recurrence_days": [
-        0,
-        2,
-        3,
-        4,
-        5,
-        6
-      ]
-    },
-    {
-      "id": "ff15dcba-c230-47eb-b8cf-409a6d5fc739",
-      "title": "Especial del día: sopa de mondongo",
-      "description": "Servido con arroz blanco, ensalada, pechuga de pollo o carne de res asada, tajadas de plátano maduro, patacón o yuca frita.",
-      "details": null,
-      "image_url": "https://menuunfolded.com/uploads/user_af4f0964-5e0a-4237-a6eb-2a47012a19ba_juanko-dev/cuquita-restaurant_20260406/featured_20260828230418.jpg",
-      "price": 14.99,
-      "promo_price": null,
-      "promo_start": null,
-      "promo_end": null,
-      "featured_size": 2,
-      "sort_order": 11,
-      "is_active": true,
-      "recurrence_days": [
-        5
-      ]
-    },
-    {
-      "id": "20897bd2-b21f-4888-b6df-2aa3e79fa66f",
-      "title": "Brazo de reina frio",
-      "description": "Relleno de fresa",
-      "details": null,
-      "image_url": "https://menuunfolded.com/uploads/user_af4f0964-5e0a-4237-a6eb-2a47012a19ba_juanko-dev/cuquita-restaurant_20260406/featured_20260830130320.jpg",
-      "price": 5.99,
-      "promo_price": null,
-      "promo_start": "2026-08-30T13:01:00+00:00",
-      "promo_end": "2026-09-06T13:01:00+00:00",
-      "featured_size": 1,
-      "sort_order": 12,
-      "is_active": true,
-      "recurrence_days": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ]
-    },
-    {
-      "id": "191206da-fdd0-48f3-bb0a-204afc29bf9c",
-      "title": "Costilla ahumada",
-      "description": null,
-      "details": "Acompañada con yuca frita y miel picante",
-      "image_url": "https://menuunfolded.com/uploads/user_af4f0964-5e0a-4237-a6eb-2a47012a19ba_juanko-dev/cuquita-restaurant_20260406/featured_20260906171503.jpg",
-      "price": 14.99,
-      "promo_price": null,
-      "promo_start": null,
-      "promo_end": null,
-      "featured_size": 2,
-      "sort_order": 13,
       "is_active": true,
       "recurrence_days": [
         0,
